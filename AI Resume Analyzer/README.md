@@ -170,9 +170,9 @@ Contributions, bug reports, and feature requests are welcome!
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-- Email: your.email@example.com
+- GitHub: [@yourusername](https://github.com/ubaid764)
+- LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/ubaidullah-arif/)
+- Email: ubaidullaharif764@gmail.com
 
 ---
 
